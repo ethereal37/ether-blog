@@ -5,15 +5,8 @@
     <link>https://ether-blog-577p.vercel.app</link>
     <description>Effortlessly share your thoughts in a calm &amp; dustless space.</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 29 Jul 2026 12:08:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 30 Jul 2026 09:33:19 GMT</lastBuildDate>
     <atom:link href="https://ether-blog-577p.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title><![CDATA[代码块测试]]></title>
-      <link>https://ether-blog-577p.vercel.app/posts/test-code.html</link>
-      <guid>https://ether-blog-577p.vercel.app/posts/test-code.html</guid>
-      <pubDate>Tue, 28 Jul 2026 16:00:00 GMT</pubDate>
-      <description><![CDATA[短代码（&lt;=5行，不折叠）：  ```python print("hello") print("world") print("test") ```  长代码（ ```python def fibonacci(n):     a, b = 0, 1     result = []     for _ in range(n):         result.append(a)         a, b]]></description>
-    </item>
     <item>
       <title><![CDATA[静的艺术：在喧嚣中寻找内心的秩序]]></title>
       <link>https://ether-blog-577p.vercel.app/posts/the-art-of-stillness.html</link>
@@ -34,6 +27,20 @@
       <guid>https://ether-blog-577p.vercel.app/posts/reading-list.html</guid>
       <pubDate>Fri, 24 Jul 2026 16:00:00 GMT</pubDate>
       <description><![CDATA[今年夏天，我有意放慢了阅读的节奏。不再追求"一年读多少本"的数量目标，而是选择了一些值得慢慢咀嚼的书。以下是我近期在读、且愿意推荐的几本。  ## 《静谧与喧嚣》  这是一本关于注意力、现代生活和内心宁静的散文集。作者以敏锐的观察力描写了日常生活中那些被我们忽略的细微瞬间——一片树叶的飘落、一杯茶的温度、一次深呼吸之间的停顿。书里没有说教，只有一个个安静的观察和思考。每次翻开这本书，就像是给自己的]]></description>
+    </item>
+    <item>
+      <title><![CDATA[0730]]></title>
+      <link>https://ether-blog-577p.vercel.app/posts/0730.html</link>
+      <guid>https://ether-blog-577p.vercel.app/posts/0730.html</guid>
+      <pubDate>Invalid Date</pubDate>
+      <description><![CDATA[--- title: 正式开放 date: 2026-07-30 tags: [公告, 博客] --- # 大家好 ## 大家好 ### 大家好]]></description>
+    </item>
+    <item>
+      <title><![CDATA[test-code]]></title>
+      <link>https://ether-blog-577p.vercel.app/posts/test-code.html</link>
+      <guid>https://ether-blog-577p.vercel.app/posts/test-code.html</guid>
+      <pubDate>Invalid Date</pubDate>
+      <description><![CDATA[]]></description>
     </item>
   </channel>
 </rss>

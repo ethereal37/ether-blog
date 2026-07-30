@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>test-code — Ether</title>
+  <meta name="description" content="…" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner" style="max-width:calc(660px + var(--sidebar-width) + var(--article-gap) + var(--content-padding) * 2);">
+      <div class="site-title">
+        <a href="../">Ether</a>
+      </div>
+      <nav class="nav">
+        <a href="../">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../feed.xml">RSS</a>
+        <button class="theme-toggle" aria-label="Toggle theme"></button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="article-page-wrapper">
+    <aside class="article-sidebar">
+      <div class="sidebar-label">On this page</div>
+      
+    </aside>
+
+    <main class="article-main">
+      <article>
+        <header class="article-header">
+          <a href="../" class="back-link">
+            <span class="back-arrow">←</span>
+            <span>回到首页</span>
+          </a>
+          <h1 class="article-title">test-code</h1>
+          <div class="article-meta">
+            <time datetime="0000-00-00">0000-00-00</time>
+            <span class="post-meta-sep">·</span>
+            <span>1 min read</span>
+            
+          </div>
+        </header>
+
+        <div class="article-content">
+          
+        </div>
+
+        <footer class="article-footer">
+          <span class="article-footer-label">感谢阅读</span>
+          <a href="../" class="back-link" style="margin-bottom: 0;">← 回到首页</a>
+        </footer>
+      </article>
+
+      <div id="waline" class="waline-wrapper"></div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav">
+        <a href="../">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../feed.xml">RSS</a>
+      </nav>
+      <p class="footer-text">&copy; 2026 Ether. Built with &diams; and calm.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@waline/client@v3/dist/waline.umd.js"></script>
+  <script>
+    Waline.init({
+      el: '#waline',
+      serverURL: 'https://waline-seven-woad.vercel.app',
+      dark: 'html[data-theme="dark"]',
+      locale: {
+        placeholder: '欢迎留言...'
+      }
+    });
+  </script>
+</body>
+</html>
