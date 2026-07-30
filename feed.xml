@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ether</title>
+    <link>https://ether-blog-577p.vercel.app</link>
+    <description>Effortlessly share your thoughts in a calm &amp; dustless space.</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Wed, 29 Jul 2026 12:08:18 GMT</lastBuildDate>
+    <atom:link href="https://ether-blog-577p.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[代码块测试]]></title>
+      <link>https://ether-blog-577p.vercel.app/posts/test-code.html</link>
+      <guid>https://ether-blog-577p.vercel.app/posts/test-code.html</guid>
+      <pubDate>Tue, 28 Jul 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[短代码（&lt;=5行，不折叠）：  ```python print("hello") print("world") print("test") ```  长代码（ ```python def fibonacci(n):     a, b = 0, 1     result = []     for _ in range(n):         result.append(a)         a, b]]></description>
+    </item>
+    <item>
+      <title><![CDATA[静的艺术：在喧嚣中寻找内心的秩序]]></title>
+      <link>https://ether-blog-577p.vercel.app/posts/the-art-of-stillness.html</link>
+      <guid>https://ether-blog-577p.vercel.app/posts/the-art-of-stillness.html</guid>
+      <pubDate>Tue, 28 Jul 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[上周末，我关掉了手机的通知，把它塞进书桌最下面的抽屉里。然后坐在窗边，看了一整个下午的书。  没有任何消息提醒，没有社交媒体的红点，没有工作群的@所有人。阳光从窗户斜斜地照进来，空气里有灰尘在缓慢地浮动。偶尔有风吹动窗帘，楼下传来小孩断断续续的练琴声。  那一刻我突然意识到：我已经记不清上一次这样完整地、不被打扰地度过一个下午是什么时候了。  ## 安静是一种奢侈品  我们生活在一个刻意设计成"永]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Hello World — 一个新的开始]]></title>
+      <link>https://ether-blog-577p.vercel.app/posts/hello-world.html</link>
+      <guid>https://ether-blog-577p.vercel.app/posts/hello-world.html</guid>
+      <pubDate>Mon, 27 Jul 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[每一个博客都有一个第一篇帖子。它就像是这个数字花园的第一颗种子，带着期待和些许不安，被轻轻埋入土壤。  这是我的第一篇博客文章。其实早在多年以前，我就有过写博客的念头。那时候还是 WordPress 和 Blogger 的时代，折腾过域名、主机和各种花哨的主题，但最终都没有坚持下来。写了几篇之后，就渐渐荒废了。  如今再回过头来看，我发现那时的自己太过于关注形式本身——这个主题好不好看、那个插件够]]></description>
+    </item>
+    <item>
+      <title><![CDATA[近期书单：那些让我慢下来的书]]></title>
+      <link>https://ether-blog-577p.vercel.app/posts/reading-list.html</link>
+      <guid>https://ether-blog-577p.vercel.app/posts/reading-list.html</guid>
+      <pubDate>Fri, 24 Jul 2026 16:00:00 GMT</pubDate>
+      <description><![CDATA[今年夏天，我有意放慢了阅读的节奏。不再追求"一年读多少本"的数量目标，而是选择了一些值得慢慢咀嚼的书。以下是我近期在读、且愿意推荐的几本。  ## 《静谧与喧嚣》  这是一本关于注意力、现代生活和内心宁静的散文集。作者以敏锐的观察力描写了日常生活中那些被我们忽略的细微瞬间——一片树叶的飘落、一杯茶的温度、一次深呼吸之间的停顿。书里没有说教，只有一个个安静的观察和思考。每次翻开这本书，就像是给自己的]]></description>
+    </item>
+  </channel>
+</rss>

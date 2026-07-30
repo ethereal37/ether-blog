@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Ether</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    .error-page {
+      min-height: 60vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: var(--space-3xl) var(--content-padding);
+    }
+    .error-code {
+      font-size: var(--text-4xl);
+      font-weight: var(--weight-bold);
+      letter-spacing: -0.03em;
+      margin-bottom: var(--space-md);
+    }
+    .error-message {
+      font-size: var(--text-lg);
+      color: var(--color-text-secondary);
+      margin-bottom: var(--space-xl);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="site-title">
+        <a href="/">
+          Ether
+        </a>
+      </div>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="about.html">About</a>
+        <a href="/feed.xml">RSS</a>
+        <button class="theme-toggle" aria-label="切换主题"></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="error-page">
+    <span style="font-size: 3rem; margin-bottom: var(--space-lg);">◇</span>
+    <h1 class="error-code">404</h1>
+    <p class="error-message">这里什么都没有，只有一阵风轻轻吹过。</p>
+    <a href="/" class="back-link" style="margin-bottom: 0;">
+      <span class="back-arrow">←</span>
+      <span>回到首页</span>
+    </a>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav">
+        <a href="/">Home</a>
+        <a href="about.html">About</a>
+        <a href="/feed.xml">RSS</a>
+      </nav>
+      <p class="footer-text">© 2026 Ether. Built with ✦ and calm.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

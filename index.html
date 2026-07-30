@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ether — 宁静无尘的个人博客</title>
+  <meta name="description" content="Effortlessly share your thoughts in a calm & dustless space." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Ether" href="/feed.xml" />
+  <style>
+    /* 首页紧凑布局——一屏内展示全部 */
+    .hero { padding: var(--space-xl) 0 var(--space-md); }
+    .hero-emoji { font-size: 2rem; margin-bottom: var(--space-sm); }
+    .hero-title { font-size: var(--text-2xl); margin-bottom: var(--space-xs); }
+    .hero-subtitle { font-size: var(--text-base); }
+    .divider { margin: var(--space-lg) auto; width: 32px; }
+    .post-list { padding: var(--space-sm) 0; }
+    .post-item { padding: var(--space-sm) 0; }
+    .section-title { margin-bottom: var(--space-md); }
+    .site-footer { padding: var(--space-lg) 0; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="site-title">
+        <a href="/">
+          Ether
+        </a>
+      </div>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="about.html">About</a>
+        <a href="/feed.xml">RSS</a>
+        <button class="theme-toggle" aria-label="切换主题"></button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero-emoji">✦</span>
+      <h1 class="hero-title">宁静无尘</h1>
+      <p class="hero-subtitle">Effortlessly share your thoughts in a calm & dustless space.</p>
+      <div class="divider"></div>
+    </div>
+  </section>
+
+  <!-- Posts -->
+  <main class="container">
+    <h2 class="section-title">Recent Posts</h2>
+    <ul class="post-list">
+      <li class="post-item">
+        <a href="posts/test-code.html" class="post-card">
+          <h3 class="post-title">代码块测试</h3>
+        </a>
+      </li>
+      <li class="post-item">
+        <a href="posts/the-art-of-stillness.html" class="post-card">
+          <h3 class="post-title">静的艺术：在喧嚣中寻找内心的秩序</h3>
+        </a>
+      </li>
+      <li class="post-item">
+        <a href="posts/hello-world.html" class="post-card">
+          <h3 class="post-title">Hello World — 一个新的开始</h3>
+        </a>
+      </li>
+      <li class="post-item">
+        <a href="posts/reading-list.html" class="post-card">
+          <h3 class="post-title">近期书单：那些让我慢下来的书</h3>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <nav class="footer-nav">
+        <a href="/">Home</a>
+        <a href="about.html">About</a>
+        <a href="/feed.xml">RSS</a>
+      </nav>
+      <p class="footer-text">© 2026 Ether. Built with ✦ and calm.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</b
