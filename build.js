@@ -91,6 +91,8 @@ function escXml(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').repla
 function slugify(text) { return text.toLowerCase().replace(/[^\w一-鿿]+/g, '-').replace(/^-|-$/g, ''); }
 
 function parseFm(raw) {
+  // Normalize Windows line endings
+  raw = raw.replace(/\r\n/g, '\n');
   var m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
   if (!m) return { meta: {}, body: raw.trim() };
   var y = m[1], bd = (m[2] || '').trim(), meta = {};
